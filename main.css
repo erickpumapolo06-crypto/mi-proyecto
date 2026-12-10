@@ -1,0 +1,80 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+h2{
+    color: white;
+}
+#cabecera{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.cabecera-menu {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: black;
+padding: 20px;
+}
+.cabecera-menu a{
+    color: white;
+}
+.contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 300px;
+}
+.contenedor-izquierda p{
+    color: white;
+}
+.contenedor-derecha {
+    display: flex;
+   justify-content: center;
+    align-items: center;
+    background-color: red;
+}
+.contenedor-servicios{
+    width: 70%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: darkgrey;
+    border-radius: 5%;
+    gap: 30px;
+    
+}
+.servicios{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    
+}
+.contenido{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 50px;
+}
+.accion{
+    display: flex;
+    justify-content: center;
+    
+}
+.contenedor-derecha p{
+    color: white;
+}
+.contenedor-derecha button{
+    border-radius: 5%;
+}
+.informacion{
+    width: auto;
+    
+    background-color: white;
+}
